@@ -1,0 +1,9 @@
+streamlit
+pandas
+plotly
+openai
+langchain
+faiss-cpu
+numpy
+python-dotenv
+matplotlib

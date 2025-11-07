@@ -1,0 +1,17 @@
+[33mcommit 4660a19ce22494935d4dd139d57582cdd4f702e9[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: Mohammadfraaj D Patel <farazpatel990@gmail.com>
+Date:   Fri Nov 7 14:06:15 2025 +0530
+
+    Final working InsightGenie update
+
+[33mcommit 464e6447b95f8783c4ca5e1602224f50deafdfd8[m
+Author: Mohammadfraaj D Patel <farazpatel990@gmail.com>
+Date:   Fri Nov 7 13:55:40 2025 +0530
+
+    Fix AI key loading and update ai_query
+
+[33mcommit cd79e65a5bc43fb88b917d4b4286b7922c759c50[m
+Author: Mohammadfraaj D Patel <farazpatel990@gmail.com>
+Date:   Fri Nov 7 13:48:51 2025 +0530
+
+    Fix OpenRouter API key loading; update ai_query.py
